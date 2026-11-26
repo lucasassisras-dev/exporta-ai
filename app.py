@@ -61,7 +61,7 @@ if enviar:
 
         except Exception as erro:
             codigo = getattr(erro, "code", "indisponível")
-            st.error(f"Falha na API Gemini. Código: {codigo}")
+            st.error(str(erro) .replace (chave, "[OCULTO]"))
 
 if st.session_state.get("kit"):
     st.markdown(st.session_state["kit"])
